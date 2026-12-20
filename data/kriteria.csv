@@ -1,0 +1,7 @@
+kode,nama_kriteria,arti,jenis,bobot
+C1,Kinerja,"Kualitas pengajaran, evaluasi mahasiswa, publikasi, luaran penelitian",Benefit,0.378
+C2,Disiplin,"Kepatuhan aturan akademik, integritas, ketepatan administrasi",Benefit,0.118
+C3,Kehadiran,"Kehadiran mengajar, rapat prodi, kegiatan kampus",Benefit,0.072
+C4,Kerja sama tim,"Kolaborasi riset, kerja tim prodi, kemitraan industri",Benefit,0.118
+C5,Inovasi,"Inovasi pembelajaran, penelitian baru, pengabdian masyarakat",Benefit,0.214
+C6,Kepemimpinan,"Memimpin prodi/riset, mentoring mahasiswa, peran senat",Benefit,0.100
