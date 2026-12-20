@@ -1,0 +1,55 @@
+```css
+/* Heading warna biru tua */
+h1, h2, h3 {
+    color: #1F4E78 !important;
+}
+
+/* Kartu metrik Streamlit */
+div[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border-left: 5px solid #1F4E78;
+    border-radius: 8px;
+    padding: 14px 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #5A6A7E;
+    font-weight: 600;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #1F4E78;
+    font-weight: 700;
+}
+
+/* Kartu Top 3 di Dashboard */
+.top3-card {
+    background: linear-gradient(135deg, #1F4E78 0%, #2C6BA0 100%);
+    color: #FFFFFF;
+    padding: 18px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(31, 78, 120, 0.22);
+    margin-bottom: 10px;
+}
+
+.top3-card .rank-badge {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #FFD966;
+    margin-bottom: 6px;
+}
+
+.top3-card .dosen-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #FFFFFF;
+}
+
+.top3-card .dosen-score {
+    font-size: 0.92rem;
+    color: #E3ECF5;
+}
