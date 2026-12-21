@@ -31,11 +31,11 @@ def hitung_bobot(matriks: list[list[float]] | np.ndarray) -> list[float]:
 
 
 def lambda_max(matriks: list[list[float]] | np.ndarray, bobot: list[float]) -> float:
-    """Menghitung λmax = Σ(jumlah_kolom[j] × bobot[j])."""
+    """Menghitung λmax = rata-rata dari (A · w) / w (selaras dengan Google Sheets)."""
     arr = np.asarray(matriks, dtype=float)
     w = np.asarray(bobot, dtype=float)
-    kolom_sum = np.sum(arr, axis=0)
-    return float(np.sum(kolom_sum * w))
+    aw = arr @ w
+    return float(np.mean(aw / w))
 
 
 def ci(lmax: float, n: int) -> float:
