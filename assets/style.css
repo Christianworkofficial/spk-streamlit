@@ -1,26 +1,38 @@
-```css
 /* Heading warna biru tua */
 h1, h2, h3 {
     color: #1F4E78 !important;
 }
 
 /* Kartu metrik Streamlit */
-div[data-testid="stMetric"] {
-    background-color: #FFFFFF;
-    border-left: 5px solid #1F4E78;
-    border-radius: 8px;
-    padding: 14px 18px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+[data-testid="stMetric"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #E2E8F0;
+    border-left: 5px solid #1F4E78 !important;
+    border-radius: 10px;
+    padding: 16px 20px;
+    box-shadow: 0 2px 8px rgba(31, 78, 120, 0.08);
 }
 
-div[data-testid="stMetricLabel"] {
-    color: #5A6A7E;
-    font-weight: 600;
+/* Label judul metrik ("Jumlah Dosen", "Jumlah Kriteria", dll.) */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] * {
+    color: #475569 !important;
+    font-weight: 600 !important;
+    font-size: 0.92rem !important;
 }
 
-div[data-testid="stMetricValue"] {
-    color: #1F4E78;
-    font-weight: 700;
+/* Nilai utama metrik ("15 Alternatif", "6 Kriteria", dll.) */
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] * {
+    color: #1F4E78 !important;
+    font-weight: 700 !important;
+}
+
+/* Teks keterangan kecil di bawah angka ("Kode A–O", "Semua Benefit", dll.) */
+[data-testid="stMetricDelta"],
+[data-testid="stMetricDelta"] * {
+    color: #0F766E !important;
+    font-weight: 500 !important;
 }
 
 /* Kartu Top 3 di Dashboard */
