@@ -1,0 +1,5 @@
+*.pyc
+venv/Lib/site-packages/altair-6.4.0.dist-info/INSTALLER
+*.json
+venv/Lib/site-packages/altair-6.4.0.dist-info/licenses/LICENSE
+/venv
