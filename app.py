@@ -30,15 +30,6 @@ cr_val = ahp.cr(ci_val, len(bobot_calc))
 hasil_saw = saw.saw_hitung(matriks_nilai, bobot_ahp, kode_alt, nama_alt)
 hasil_topsis = topsis.topsis_hitung(matriks_nilai, bobot_ahp, kode_alt, nama_alt)["hasil"]
 
-# Status sumber data di sidebar
-status_teks, is_live = utils.cek_sumber_data()
-with st.sidebar:
-    st.markdown("### Status Sumber Data")
-    if is_live:
-        st.success(status_teks)
-    else:
-        st.warning(status_teks)
-    st.caption("Proyek UAS SPK — Kelompok 5 (UNM Fiktif)")
 
 # Header Dashboard
 st.title("🎓 SPK Pemilihan Dosen Terbaik")

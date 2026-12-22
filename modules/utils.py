@@ -14,7 +14,7 @@ import streamlit as st
 # ==============================================================================
 # KONFIGURASI SUMBER DATA
 # ==============================================================================
-USE_GOOGLE_SHEETS: bool = True
+USE_GOOGLE_SHEETS: bool = False
 ID_GOOGLE_SHEETS: str = "1ABEDTJKojySV_KTgVO1TwDkvdOtDntWERjTqV-AgKwU"
 
 # Nama tab aktual di Google Sheets "PROJEK SPK UAS Kelompok 5"
@@ -81,18 +81,6 @@ def _read_csv(nama_tab: str, filename: str) -> pd.DataFrame:
             pass
     return pd.read_csv(DATA_DIR / filename)
 
-
-def cek_sumber_data() -> tuple[str, bool]:
-    """Memeriksa apakah aplikasi sedang menggunakan Google Sheets atau fallback lokal."""
-    if not USE_GOOGLE_SHEETS:
-        return "CSV Lokal (USE_GOOGLE_SHEETS = False)", False
-    try:
-        rows = _fetch_sheet_rows(TAB_DATA)
-        if rows:
-            return "Google Sheets (Live)", True
-    except Exception:
-        pass
-    return "CSV Lokal (Fallback — Google Sheets tidak dapat diakses)", False
 
 
 def load_kriteria() -> pd.DataFrame:
